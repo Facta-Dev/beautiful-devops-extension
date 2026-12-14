@@ -41,9 +41,12 @@ ships in this repository.
 
 Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) —
 Keep a Changelog format, dated entries, newest first (see CLAUDE.md for the
-convention). Latest, in one line: the multi-part eval graders were split into. Evaluated 2026-12-14: all three eval cases score positive deltas (+0.87 / +0.81 / +0.58).
-one-assertion-per-file graders the judge grades individually, and the checker
-skips committed eval-results archives.
+convention). Latest, in one line: the multi-part eval graders were split into
+one-assertion-per-file graders the judge grades individually, the checker
+skips committed eval-results archives, and a `channel-listing-optimizer`
+agent joined the kit — a Facta-Dev customization of the ei2 SEO/GEO listing
+methodology (see [CREDITS.md](CREDITS.md)). Evaluated 2026-12-14: all three
+eval cases score positive deltas (+0.87 / +0.81 / +0.58).
 
 ## The playbooks
 
@@ -162,7 +165,13 @@ python3 -I -m unittest discover -s tests -t .
 This repo carries the platform kit plane from
 [`ai-coding-playbook`](https://github.com/Facta-Dev/ai-coding-playbook):
 `.claude/agents`, `.claude/skills`, `.claude/commands`, and the
-`model-routing:ollama` block in `CLAUDE.md`.
+`model-routing:ollama` block in `CLAUDE.md`. The
+`channel-listing-optimizer` agent optimizes one channel's store listing
+for store search and AI answer engines against the listing-as-code
+contract (§7, D8). Some agents in this pack are Facta-Dev customizations
+of ei2 methodology agents (https://facta.dev/products/ei2), used under
+their MIT license — the provenance and what changed are in
+[CREDITS.md](CREDITS.md).
 
 Verify or repair the wiring from the playbook checkout:
 

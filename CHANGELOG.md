@@ -10,6 +10,19 @@ All notable changes to this project are listed here. Versions follow
 
 ## [0.1.1] - 2026-12-14
 
+### Added
+
+- **`channel-listing-optimizer` agent in the agent kit.** A repo-bound
+  Claude Code agent at `.claude/agents/core/` that researches honest
+  store-search and AI-answer-engine keywords for one channel (qualitative
+  signals only, never claimed volumes) and writes or audits that channel's
+  store listing — `name.txt`, `short_description.txt`, `description.md`,
+  `single_purpose.md` — against §7, D8 and the review skill's priority
+  order, reporting findings as severity + file:line + the smallest fix.
+  Adapted by Facta-Dev from the ei2 packages `gtm-write-seo-geo-content`
+  and `gtm-research-keywords` (MIT); provenance in [CREDITS.md](CREDITS.md),
+  the customization note in the agent itself.
+
 ### Changed
 
 - **Narrow multi-part eval graders to one assertion per file.** Compound
