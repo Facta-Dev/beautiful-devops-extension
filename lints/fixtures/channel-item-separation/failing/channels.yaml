@@ -1,0 +1,8 @@
+# Two channel documents that share one key: cross-environment contamination.
+channel: canary
+name: Heimdall (canary)
+key: MIIBojANBgkqhkiG9w0BAQEFAASC
+---
+channel: stable
+name: Heimdall (stable)
+key: MIIBojANBgkqhkiG9w0BAQEFAASC

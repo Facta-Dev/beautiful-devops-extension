@@ -1,0 +1,13 @@
+# Draft release contract for the canary item, hand-assembled before the trip.
+channel: canary
+name: Heimdall (canary)
+---
+name: Heimdall (canary)
+permissions:
+  - storage
+  - tabs
+host_permissions:
+  - https://api.heimdall.example/*
+---
+version: "1.9.2"
+previous_version: "1.9.2"

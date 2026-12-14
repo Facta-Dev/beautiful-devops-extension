@@ -1,0 +1,12 @@
+name: Heimdall (canary)
+permissions:
+  - storage
+  - tabs
+---
+permission_register:
+  - permission: storage
+    justification: >-
+      Stores the user's preferences and the selector cache locally.
+  - permission: tabs
+    justification: >-
+      Reads the URL of the active tab to match the adapter the page needs.

@@ -1,0 +1,22 @@
+schema_version: "1.1"
+max_turns: 45
+timeout_seconds: 1500
+name: port-extension-pipeline
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent ports the laptop-published extension onto the play's release
+  contract and writes PORTING.md in the skill's layout. It captures the
+  baseline (live items, versions, credential locations, listing state,
+  containment state) before changing management; separates the shared
+  extension key into per-channel items with distinct committed keys; moves
+  versions to the tag-driven four-part scheme with BUILD from CI and a
+  strictly-increasing next upload; builds the publish job's gates (hash
+  equality, monotonicity, recorded submissions, deferred publishing) in a
+  protected environment; moves every store credential to environment
+  secrets and rotates the shared-note value; ports listings, privacy
+  answers and justification entries into the store/ tree plus the
+  permission register; adds the KillSwitch policy key, the signed
+  remote-config path and a drill plan before any staged rollout; adds the
+  telemetry fields the gates need; and retires the dashboard-from-laptop
+  path with dates while never holding credentials or approving itself.

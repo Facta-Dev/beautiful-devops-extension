@@ -1,0 +1,7 @@
+# Default publishing hands go-live timing to the stores.
+store: cws
+item: heimdall-canary
+publish: default
+---
+store: edge
+item: heimdall-edge

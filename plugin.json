@@ -1,0 +1,59 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "beautiful-devops-extension",
+  "version": "0.1.0",
+  "description": "Ship a browser extension: three skills distilled from the facta browser-extension delivery play (channel separation, deterministic packaging, store publishing, enterprise CRX feeds, staged rollout), plus a policy pack that proves each rule fires.",
+  "author": {
+    "name": "Facta-Dev",
+    "url": "https://github.com/Facta-Dev"
+  },
+  "homepage": "https://facta.dev/products/beautiful",
+  "repository": "https://github.com/Facta-Dev/beautiful-devops-extension",
+  "license": "MIT",
+  "keywords": [
+    "browser-extension",
+    "chrome-web-store",
+    "code-review",
+    "crx",
+    "devops",
+    "edge-addons",
+    "firefox-amo",
+    "policy",
+    "porting",
+    "release",
+    "rollback",
+    "skill"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Beautiful DevOps Extension",
+        "shortDescription": "Ship and review store releases",
+        "longDescription": "Three skills for browser-extension release engineers on the Chrome Web Store, Edge Add-ons, Firefox AMO and enterprise channels, distilled from the facta browser-extension delivery playbook (channels, packaging, store publishing, enterprise feeds, staged rollout, containment).\n\ndevops-extension-best-practices guides new release work: one store item per channel with committed keys and baked endpoints; four-part tag-driven versions, strictly increasing per upload; the deterministic ZIP with its bundle scan and permission diff; the approval-gated publish job through the store APIs with deferred publishing; listing, privacy answers and permission justifications as reviewed code; enterprise delivery through private listings or a self-hosted CRX update feed with a HSM-held key; staged rollout with health gates and the kill switch.\n\ndevops-extension-review reviews a release setup — publish jobs, channel inventories, store listings, update feeds, packaged bundles, containment policy — and returns a prioritized report. Remote code and credential exposure rank above everything. Every finding cites a file and line, the play rule it breaks, and the smallest fix.\n\ndevops-extension-port moves hand-run release pipelines onto the contract — dashboard publishing into approval-gated CI with deferred publishing, one shared extension ID into per-channel items, hand-pasted versions into tag-driven four-part versioning, dashboard listing edits into listing-as-code, and silence into governed telemetry with rehearsed containment — porting evidence first and writing a PORTING.md.\n\nThe skills contain instructions and reference text only. They make no network calls and collect no data. A policy pack (stdlib Python rules with failing and passing fixtures) in the GitHub repository proves each machine-checkable rule fires; every rule maps one-to-one to a play section and can be ported to a CI gate or the stores' own lint tooling.",
+        "developerName": "Facta-Dev",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Design governed extension release pipelines and store listings",
+          "Review release setups with cited play rules",
+          "Port hand-run publishing into the contract",
+          "Enforce the machine-checkable rules with a proven policy pack"
+        ],
+        "websiteURL": "https://github.com/Facta-Dev/beautiful-devops-extension",
+        "supportURL": "https://github.com/Facta-Dev/beautiful-devops-extension/issues",
+        "privacyPolicyURL": "https://github.com/Facta-Dev/beautiful-devops-extension/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/Facta-Dev/beautiful-devops-extension/blob/main/PRIVACY.md",
+        "defaultPrompt": [
+          "Review this release setup before the next store upload",
+          "Separate our extension's channels into per-store items",
+          "Draft the permission register entries and justifications for this build"
+        ],
+        "brandColor": "#24486B",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "publication": {
+        "release_notes": "Initial release: three extension-release skills, the policy pack with proven rules, and the release checklists."
+      }
+    }
+  }
+}

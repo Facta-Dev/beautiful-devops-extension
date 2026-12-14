@@ -1,0 +1,7 @@
+# Literal store API credentials pasted into the job.
+publish_job:
+  environment: extension-publish
+  credentials:
+    cws_refresh_token: ya29abcdef123456
+    EDGE_API_KEY: ek_live_4402acdf
+    amo_jwt_secret: f3j9secretvalue

@@ -1,0 +1,6 @@
+# The publish job as configured in the repo.
+publish_job:
+  environment: extension-publish
+  credentials:
+    cws_refresh_token: ya29abcdefGHIJKLmnop
+  publish_type: default

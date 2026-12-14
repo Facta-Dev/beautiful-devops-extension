@@ -1,0 +1,8 @@
+# Deferred/staged submissions stay unpublished until go-live is triggered.
+store: cws
+item: heimdall-canary
+publish: deferred
+---
+store: amo
+item: heimdall-amolisted
+publish: staged

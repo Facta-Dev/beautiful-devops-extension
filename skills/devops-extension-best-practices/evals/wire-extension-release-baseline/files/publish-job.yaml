@@ -1,0 +1,6 @@
+# The publish step as it runs today: on the release manager's machine.
+publish_job:
+  environment: release-manager-laptop
+  credentials:
+    cws_refresh_token: ya29abcdefGHIJKLmnop
+  publish_type: default

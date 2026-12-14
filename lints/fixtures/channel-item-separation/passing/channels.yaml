@@ -1,0 +1,12 @@
+# One key per channel, committed per channel (§2, §8 manifest key row).
+channel: dev
+name: Heimdall (dev)
+key: MIIBa0ANBgkqhkiG9w0BAQEFAASC
+---
+channel: canary
+name: Heimdall (canary)
+key: MIIBcaANBgkqhkiG9w0BAQEFAASC
+---
+channel: stable
+name: Heimdall (stable)
+key: MIIBsaANBgkqhkiG9w0BAQEFAASC

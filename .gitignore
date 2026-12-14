@@ -1,0 +1,18 @@
+.DS_Store
+dist/
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/install-state.json
+.claude/backups/
+.claude/logs/
+.codegraph/
+.claude/costs.json
+.ruff_cache/
+graphify-out/
+__pycache__/
+*.pyc
+*.pyo
+.claude/.costs.json.*
+
+# local eval-run artifacts (report.html + kept sandboxes)
+evals/results/

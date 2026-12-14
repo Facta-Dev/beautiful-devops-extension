@@ -1,0 +1,44 @@
+{
+  "_comment": [
+    "Context for the YAML example blocks in the docs. Read by",
+    "scripts/check-examples.py. A block with no entry is validated: it must",
+    "parse as multi-document YAML and stay silent under every policy rule in",
+    "lints/engine.py. A block with skip, and a reason, is quoted material the",
+    "engine must not judge — findings quoted from the worked review, for",
+    "example. Blocks are numbered from 1 in the order they appear, and",
+    "first_line must match the block's first non-blank line, so adding,",
+    "moving, or editing a block fails the check until this file is updated.",
+    "Blocks that are not YAML (bash, js, xml, text, markdown templates) are",
+    "skipped with the recorded reason 'not a YAML example'."
+  ],
+  "files": {
+    "examples/review-extension.md": {
+      "blocks": {
+        "2": {
+          "first_line": "publish_job:",
+          "skip": "finding quoted from the reviewed file: a store API credential in the publish job and a default publish"
+        },
+        "3": {
+          "first_line": "channel: stable",
+          "skip": "fragment of the channel inventory: the shared-key finding is cross-document in the reviewed file"
+        },
+        "4": {
+          "first_line": "version: \"1.9.2.15\"",
+          "skip": "finding quoted from the reviewed file: a version that does not increase over the live item"
+        },
+        "6": {
+          "first_line": "policy_keys:",
+          "skip": "finding quoted from the reviewed file: a managed policy declaration with no containment switch"
+        }
+      }
+    },
+    "skills/devops-extension-best-practices/references/pipeline-publishing-and-evidence.md": {
+      "blocks": {
+        "2": {
+          "first_line": "graph: extension-release",
+          "skip": "quoted verbatim from the play's §11 release graph; its shorthand map syntax is graph notation, not a contract document the engine judges"
+        }
+      }
+    }
+  }
+}

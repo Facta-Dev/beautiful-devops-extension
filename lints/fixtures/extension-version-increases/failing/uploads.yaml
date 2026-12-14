@@ -1,0 +1,9 @@
+# A non-increasing version and a shape that Appendix D denies.
+version: "1.9.2.15"
+previous_version: "1.9.2.16"
+---
+version: "1.9.2"
+previous_version: "1.9.2.16"
+---
+version: "1.9.2.70000"
+previous_version: "1.9.2.16"

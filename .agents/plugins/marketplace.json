@@ -1,0 +1,20 @@
+{
+  "name": "beautiful-devops-extension",
+  "interface": {
+    "displayName": "Beautiful DevOps Extension"
+  },
+  "plugins": [
+    {
+      "name": "beautiful-devops-extension",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

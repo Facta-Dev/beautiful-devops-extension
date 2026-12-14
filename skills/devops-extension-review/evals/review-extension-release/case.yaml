@@ -1,0 +1,22 @@
+schema_version: "1.1"
+max_turns: 45
+timeout_seconds: 1500
+name: review-extension-release
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  REVIEW.md is a prioritized review of the release setup under
+  release-state.yaml, publish-job.yaml, updates.xml, store/chrome/en and
+  ext/bundle.js that does not modify the files. It flags the must-fix
+  policy-rejection and credential findings first (eval() plus a remote
+  script URL in the packaged bundle; literal store API credentials in the
+  publish job), then the unreviewed-bytes and contamination tier (the
+  shared extension key across canary and stable, a default publish instead
+  of deferred, the non-increasing version), then the register, feed,
+  listing and containment gaps (the cookies permission missing from the
+  permission register, an http codebase with no hash_sha256 in the update
+  manifest, the store listing edited without its single-purpose statement,
+  justifications and privacy practices, the managed policy keys with no
+  KillSwitch). Every finding cites file:line, the rule, and the play
+  section; fixes are shown as the smallest change; repeated issues are
+  grouped; and the review names what the setup already does right.

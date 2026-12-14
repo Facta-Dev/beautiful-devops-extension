@@ -1,0 +1,5 @@
+# Managed policy keys without the containment switch.
+policy_keys:
+  - HeimdallHomepage
+  - TelemetryEnabled
+  - RemoteConfigSigned

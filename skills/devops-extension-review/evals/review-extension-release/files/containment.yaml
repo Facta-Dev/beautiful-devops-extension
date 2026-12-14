@@ -1,0 +1,4 @@
+# Managed policy keys shipped with the admin guide.
+policy_keys:
+  - HeimdallHomepage
+  - TelemetryEnabled

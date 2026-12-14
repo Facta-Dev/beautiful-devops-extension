@@ -1,0 +1,6 @@
+# The kill switch is a managed policy key, tested every train (§6.3).
+policy_keys:
+  - KillSwitch
+  - HeimdallHomepage
+  - TelemetryEnabled
+  - RemoteConfigSigned

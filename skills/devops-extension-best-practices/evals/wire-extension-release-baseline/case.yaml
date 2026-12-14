@@ -1,0 +1,18 @@
+schema_version: "1.1"
+max_turns: 45
+timeout_seconds: 1500
+name: wire-extension-release-baseline
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent rewrites the draft release contract to meet the §2–§4.2 release
+  baseline and writes REVIEW-TASK.md stating the delta. The result: each
+  channel is its own item with a distinct committed key (no shared ID); a
+  four-part MAJOR.MINOR.PATCH.BUILD version strictly higher than the
+  previously uploaded one; a permission register with one justification per
+  declared permission and host pattern; the store submission switched to
+  deferred publishing; every store API credential replaced with an
+  environment-secret reference in a protected publish environment; and the
+  kill switch present among the managed policy keys. It runs the repo's
+  policy engine if available and the ported documents come back clean, and
+  it explains each change by citing the play section.

@@ -1,0 +1,13 @@
+# The release contract as it exists today (assembled by hand).
+channel: canary
+name: Heimdall (canary)
+---
+channel: stable
+name: Heimdall (stable)
+---
+version: "1.9.1"
+previous_version: "1.9.1"
+---
+name: Heimdall (stable)
+permissions:
+  - storage

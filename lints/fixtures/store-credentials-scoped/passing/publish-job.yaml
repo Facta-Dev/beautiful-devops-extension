@@ -1,0 +1,9 @@
+# Environment secrets resolved in the protected job only.
+publish_job:
+  environment: extension-publish
+  credentials:
+    cws_refresh_token: env/extension-publish/cws_refresh_token
+    EDGE_API_KEY: env/extension-publish/EDGE_API_KEY
+    amo_jwt_secret: env/extension-publish/AMO_JWT_SECRET
+  env:
+    CWS_ITEM_ID: "${{ vars.CWS_ITEM_ID }}"

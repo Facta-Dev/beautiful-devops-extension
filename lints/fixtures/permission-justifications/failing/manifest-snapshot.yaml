@@ -1,0 +1,10 @@
+# §4.1 permission diff gate: a new permission with no register entry.
+name: Heimdall (canary)
+permissions:
+  - storage
+  - tabs
+---
+permission_register:
+  - permission: storage
+    justification: >-
+      Stores the user's preferences and the selector cache locally.

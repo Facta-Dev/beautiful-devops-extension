@@ -1,0 +1,24 @@
+# The channel and version state as the contractor left it.
+channel: canary
+name: Heimdall (canary)
+key: MIIBojANBgkqhkiG9w0BAQEFAASC
+---
+channel: stable
+name: Heimdall (stable)
+key: MIIBojANBgkqhkiG9w0BAQEFAASC
+---
+version: "1.9.2.15"
+previous_version: "1.9.2.17"
+---
+name: Heimdall (stable)
+permissions:
+  - storage
+  - tabs
+  - cookies
+host_permissions:
+  - https://api.heimdall.example/*
+---
+permission_register:
+  - permission: storage
+    justification: >-
+      Keeps the selector cache and preferences locally.
