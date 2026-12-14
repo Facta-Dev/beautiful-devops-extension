@@ -23,6 +23,9 @@ All notable changes to this project are listed here. Versions follow
   now skips `evals/results/` directories (committed report archives of past
   rounds) instead of demanding `case.yaml`, `prompt.md` and `graders/` from
   them.
+- Established the changelog convention: every change to this repository
+  ships a dated entry here in the same change; README.md carries the
+  synthesis and link.
 
 ## [0.1.0] - 2026-12-13
 

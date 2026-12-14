@@ -37,6 +37,14 @@ skills teach and enforce the release contract; they are not the product
 itself — no extension source tree, no store credentials, and no MCP server
 ships in this repository.
 
+### Changelog
+
+Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) —
+Keep a Changelog format, dated entries, newest first (see CLAUDE.md for the
+convention). Latest, in one line: the multi-part eval graders were split into
+one-assertion-per-file graders the judge grades individually, and the checker
+skips committed eval-results archives.
+
 ## The playbooks
 
 These skills are the runnable, machine-checked enforcement of the
