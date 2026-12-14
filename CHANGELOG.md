@@ -26,6 +26,10 @@ All notable changes to this project are listed here. Versions follow
 - Established the changelog convention: every change to this repository
   ships a dated entry here in the same change; README.md carries the
   synthesis and link.
+- Evaluated 2026-12-14 with `claude plugin eval` on the Ollama workhorse
+  (`--model sonnet`, staged workspaces, with/without ablation): all three cases
+  improve with the skills over the no-plugin baseline — mean deltas +0.87 / +0.81 / +0.58
+  (best-practices / port / review).
 
 ## [0.1.0] - 2026-12-13
 

@@ -41,7 +41,7 @@ ships in this repository.
 
 Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) —
 Keep a Changelog format, dated entries, newest first (see CLAUDE.md for the
-convention). Latest, in one line: the multi-part eval graders were split into
+convention). Latest, in one line: the multi-part eval graders were split into. Evaluated 2026-12-14: all three eval cases score positive deltas (+0.87 / +0.81 / +0.58).
 one-assertion-per-file graders the judge grades individually, and the checker
 skips committed eval-results archives.
 

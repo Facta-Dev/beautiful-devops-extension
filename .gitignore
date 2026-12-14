@@ -15,4 +15,4 @@ __pycache__/
 .claude/.costs.json.*
 
 # local eval-run artifacts (report.html + kept sandboxes)
-evals/results/
+**/evals/results/
