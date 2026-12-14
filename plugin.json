@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "beautiful-devops-extension",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ship a browser extension: three skills distilled from the facta browser-extension delivery play (channel separation, deterministic packaging, store publishing, enterprise CRX feeds, staged rollout), plus a policy pack that proves each rule fires.",
   "author": {
     "name": "Facta-Dev",

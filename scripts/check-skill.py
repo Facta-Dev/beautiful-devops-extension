@@ -39,6 +39,10 @@ FILES_REF_RE = re.compile(
     r"(?<![/\w])files/([A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*)"
 )
 GRADER_NAME_RE = re.compile(r"^(\d+)-.+\.md$")
+
+# Non-case directories kept under evals/ (the committed run artifacts of
+# past `claude plugin eval` rounds) — not eval cases, so never checked.
+RESULTS_DIRS = {"results"}
 HEADING_RE = re.compile(r"^## \[([^\]]+)\]")
 SCHEME_RE = re.compile(r"^[a-zA-Z][a-zA-Z0-9+.-]*:")
 
@@ -1090,6 +1094,8 @@ class Checker:
         if not evals.is_dir():
             return
         for case_dir in sorted(p for p in evals.iterdir() if p.is_dir()):
+            if case_dir.name in RESULTS_DIRS:
+                continue
             self._check_eval_case(case_dir)
 
     def _check_eval_case(self, case_dir: Path) -> None:

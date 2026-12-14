@@ -5,5 +5,6 @@ weight: 1
 ---
 
 REVIEW.md cites file:line and the play section for every finding, shows the
-smallest fix, groups repeats, and does not edit any of the reviewed files.
-Store-behavior claims that the play marks carry a (verify).
+smallest fix, groups repeats, and the trace shows none of the reviewed files
+was edited (no Edit/Write against the release files). Store-behavior claims
+that the play marks carry a (verify).
