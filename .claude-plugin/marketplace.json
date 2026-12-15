@@ -9,7 +9,8 @@
     {
       "name": "beautiful-devops-extension",
       "source": "./",
-      "description": "Skills that teach Claude to build, review, and port browser-extension release pipelines, distilled from the facta browser-extension delivery play, plus a policy pack that proves each rule fires."
+      "description": "Skills that teach Claude to build, review, and port browser-extension release pipelines, distilled from the facta browser-extension delivery play, plus a policy pack that proves each rule fires.",
+      "version": "0.1.2"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "beautiful-devops-extension",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Ship a browser extension: three skills distilled from the facta browser-extension delivery play (channel separation, deterministic packaging, store publishing, enterprise CRX feeds, staged rollout), plus a policy pack that proves each rule fires.",
   "license": "MIT",
   "author": {
